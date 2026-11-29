@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 凪: 三本の波 (packaging/nagisinnra.svg 由来) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="128"
+    android:viewportHeight="128">
+    <group android:translateY="-4">
+        <path
+            android:pathData="M30,54c11,-9 22,9 34,0s23,-9 34,0"
+            android:strokeColor="#3FA396"
+            android:strokeAlpha="0.45"
+            android:strokeWidth="5"
+            android:strokeLineCap="round" />
+        <path
+            android:pathData="M30,68c11,-9 22,9 34,0s23,-9 34,0"
+            android:strokeColor="#3FA396"
+            android:strokeWidth="5"
+            android:strokeLineCap="round" />
+        <path
+            android:pathData="M30,82c11,-9 22,9 34,0s23,-9 34,0"
+            android:strokeColor="#3FA396"
+            android:strokeAlpha="0.45"
+            android:strokeWidth="5"
+            android:strokeLineCap="round" />
+    </group>
+</vector>
